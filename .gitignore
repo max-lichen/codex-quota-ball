@@ -1,0 +1,27 @@
+# Local builds and packaged releases
+*.exe
+*.pdb
+/orb.ico
+/bin/
+/obj/
+/dist/
+
+# WPF test output and demo frames
+/checks/
+/frames/
+/charge-frames/
+/pop-frames/
+/*.png
+/result.txt
+/position.txt
+
+# Editor and local settings
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+.env
+.env.*
+Thumbs.db
+Desktop.ini
