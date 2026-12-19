@@ -59,6 +59,11 @@
 
 想改手感，可以从 [Motion.cs](Motion.cs) 的甩动判断与重力参数、[Charge.cs](Charge.cs) 的蓄力曲线开始。书法数字和山水在 [Ink.cs](Ink.cs)，墨迹拖尾在 [Tail.cs](Tail.cs)，额度读取在 [Quota.cs](Quota.cs)。
 
+## 贡献者
+
+- [max-lichen](https://github.com/max-lichen) 是项目作者，提出了把额度球甩出去解压的想法，设计了水墨风格和蓄力、接球等玩法。
+- [Codex](https://github.com/codex) 作为 AI 编程助手，协助实现了额度同步、水墨绘制和弹跳物理效果，并参与测试和文档编写。
+
 ## 许可
 
 [MIT](LICENSE) · 个人开源项目，与 OpenAI 无隶属关系。
